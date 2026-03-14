@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>loja local</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section id="home" class="page home"> 
+<div class="navigation">
+        <ul>
+            <li class="list active">
+                <a href="#home">
+                    <span class="icon"><ion-icon name="home-outline"></ion-icon></span>
+                    <span class="text">home</span>
+                </a>
+            </li>
+            
+            <li class="list">
+                <a href="#creat">
+                    <span class="icon"><ion-icon name="create-outline"></ion-icon></span>
+                    <span class="text">creat</span>
+                </a>
+            </li>
+            
+            <li class="list">
+                <a href="#perflog">
+                    <span class="icon"><ion-icon name="person-circle-outline"></ion-icon></span>
+                    <span class="text">perflog</span>
+                </a>
+            </li>
+            <div class="indicator"></div>
+        </ul>
+    </div>
+
+    <div id="home-pesquisa">
+        <div class="pesquisa-mais"><ion-icon name="ellipsis-vertical-outline"></ion-icon></div>
+        <div class="pesquisa-text"><input type="text" placeholder="pesquisar"><ion-icon name="search-outline"></ion-icon></div>
+        <div class="pesquisa-conta"><ion-icon name="radio-button-off-outline"></ion-icon></div>
+    </div>
+
+    <div id="scree-buy">
+        <div class="loja-exemple " id="bottone5">
+            <a href="#openLoja">
+                <h2>---loja---</h2>
+            </a>
+        </div>
+        <div class="loja-exemple" id="bottone5">
+            <h2>---loja---</h2>
+        </div>
+        <div class="loja-exemple" id="bottone5">
+            <h2>---loja---</h2>
+        </div>
+        <div class="loja-exemple" id="bottone5">
+            <h2>---loja---</h2>
+        </div>
+        <div class="loja-exemple" id="bottone5">
+            <h2>---loja---</h2>
+        </div>
+    </div>
+
+    </section>
+    <section id="creat" class="page">
+    
+        <div class="navigation">
+        <ul>
+            <li class="list active">
+                <a href="#home">
+                    <span class="icon"><ion-icon name="home-outline"></ion-icon></span>
+                    <span class="text">home</span>
+                </a>
+            </li>
+            
+            <li class="list">
+                <a href="#creat">
+                    <span class="icon"><ion-icon name="create-outline"></ion-icon></span>
+                    <span class="text">creat</span>
+                </a>
+            </li>
+            
+            <li class="list">
+                <a href="#perflog">
+                    <span class="icon"><ion-icon name="person-circle-outline"></ion-icon></span>
+                    <span class="text">perflog</span>
+                </a>
+            </li>
+            <div class="indicator"></div>
+        </ul>
+    </div>
+
+
+    </section>
+    <section id="perflog" class="page">
+        <div class="navigation">
+        <ul>
+            <li class="list active">
+                <a href="#home">
+                    <span class="icon"><ion-icon name="home-outline"></ion-icon></span>
+                    <span class="text">home</span>
+                </a>
+            </li>
+            
+            <li class="list">
+                <a href="#creat">
+                    <span class="icon"><ion-icon name="create-outline"></ion-icon></span>
+                    <span class="text">creat</span>
+                </a>
+            </li>
+            
+            <li class="list">
+                <a href="#perflog">
+                    <span class="icon"><ion-icon name="person-circle-outline"></ion-icon></span>
+                    <span class="text">perflog</span>
+                </a>
+            </li>
+            <div class="indicator"></div>
+        </ul>
+    </div>
+    
+    </section>
+
+         
+    <section  id="openLoja" class="page" >
+        <div class="navigation">
+            <ul>
+                <li class="list active">
+                    <a href="#home">
+                        <span class="icon"><ion-icon name="home-outline"></ion-icon></span>
+                        <span class="text">home</span>
+                    </a>
+                </li>
+            
+                <li class="list">
+                    <a href="#creat">
+                        <span class="icon"><ion-icon name="create-outline"></ion-icon></span>
+                        <span class="text">creat</span>
+                    </a>
+                </li>
+            
+                <li class="list">
+                    <a href="#perflog">
+                        <span class="icon"><ion-icon name="person-circle-outline"></ion-icon></span>
+                        <span class="text">perflog</span>
+                    </a>
+                </li>
+                <div class="indicator"></div>
+            </ul>
+        </div>
+        <div id="home-pesquisa">
+            <div class="pesquisa-mais"><ion-icon name="ellipsis-vertical-outline"></ion-icon></div><a class="voltar-home" href="#home"><ion-icon name="arrow-back-outline"></ion-icon></a>
+            <div class="pesquisa-text"><input type="text" placeholder="pesquisar"><ion-icon name="search-outline"></ion-icon></div>
+            <div class="pesquisa-conta"><ion-icon name="radio-button-off-outline"></ion-icon></div>
+        </div>
+
+
+        <div class="loja-home">
+
+            <div class="home-itens">
+                <div class="itens">
+                    <div class="itens-buy-home"></div>
+                    <div id="img"><img src="/produto-mantega.png" alt=""></div>
+                    <div class="bottom-itens">
+                        <div class="itens-preco-home"><p>preço: R$ 27</p></div>
+                        <div class="itens-infor-home">
+                            <ul>
+                                <li>valor/kg: <span id="peso"></span></li>
+                                <li>kg: <span id="kg"></span></li>
+                                <li>tara: <span id="tara"></span></li>
+                            </ul>
+                        </div>
+                            <div class="itens-selecty-home"><select name="select-quantia" id="nunber">
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                </select>
+                            </div>
+                        
+                        
+                        </div>
+                    </div>
+            </div>
+        </div>
+    </section>
+    
+    
+
+ <script  type = "module"  src = " https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js " > </script>
+     <script nomodule src = " https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js " >   </script>
+     <script src="/script.js">
+     </script>
+</body>
+</html>
